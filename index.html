@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>House Renting Application</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>House Renting Application</h1>
+        <br>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#houses">Houses</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="search-section">
+        <input type="text" id="search" placeholder="Search by location...">
+    </section>
+
+    <section id="houses" class="container">
+
+        <div class="card">
+            <img src="1.jpg" class="house-img">
+            <h3>2 Bedroom kitchen palor with modern toilet Apartment </h3>
+            <p>Location: Markepe</p>
+            <p>Price: 30,000FCFA/month</p>
+            <button class="details-btn">View Details</button>
+        </div>
+
+        <p>
+        <div class="card">
+            <img src="2.jpg" class="house-img">
+            <h3>3 Bedroom Kitchen palor with modern toilet</h3>
+            <p>Location: Bepanda</p>
+            <p>Price: 50,000FCFA/month</p>
+            <button class="details-btn">View Details</button>
+        </div>
+        </p>
+
+        <div class="card">
+            <img src="3.jpg" class="house-img">
+            <h3>2 Bedroom Kitchen palor with modern toilet</h3>
+            <p>Location: Bonanjo</p>
+            <p>Price: 30,000FCFA/month</p>
+            <button class="details-btn">View Details</button>
+        </div>
+        <p>
+        <div class="card">
+            <img src="4.jpg" class="house-img">
+            <h3>Single Bedroom Kitchen palor with modern toilet</h3>
+            <p>Location: bonamousadi</p>
+            <p>Price: 30,000FCFA/month</p>
+            <button class="details-btn">View Details</button>
+        </div>
+        </p>
+        <div class="card">
+            <img src="5.jpg" class="house-img">
+            <h3> 3 Bedroom Kitchen palor with modern toilet</h3>
+            <p>Location: Bonaberi</p>
+            <p>Price: 45,000FCFA/month</p>
+            <button class="details-btn">View Details</button>
+        </div>
+        <p>
+        <div class="card">
+            <img src="6.jpg" class="house-img">
+            <h3> 2 Bedroom Kitchen palor with modern toilet</h3>
+            <p>Location: markepe</p>
+            <p>Price: 30,000FCFA/month</p>
+            <button class="details-btn">View Details</button>
+        </div>
+        </p>
+        <div class="card">
+            <img src="7.jpg" class="house-img">
+            <h3> 2 Bedroom Kitchen palor with modern toilet</h3>
+            <p>Location: Akwa</p>
+            <p>Price: 35,000FCFA/month</p>
+            <button class="details-btn">View Details</button>
+        </div>
+        <p>
+        <div class="card">
+            <img src="8.jpg" class="house-img">
+            <h3> 3 Bedroom Kitchen palor with modern toilet</h3>
+            <p>Location: bonaberi</p>
+            <p>Price: 50,000FCFA/month</p>
+            <button class="details-btn">View Details</button>
+
+        </div>
+        </p>
+
+    </section>
+
+    <!-- IMAGE MODAL -->
+    <div id="imageModal" class="modal">
+        <span id="closeModal">&times;</span>
+        <img id="modalImg">
+    </div>
+
+    <section id="contact" class="contact">
+        <h2>Contact Owner</h2>
+        <form action="Registe.php" method="post">
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Enter your Name" name="Name">
+                <input type="text" id="number" placeholder="Enter your phoneNumber" name="phoneNumber">
+                <input type="text" id="email" placeholder=" Enter your Email" name="Email">
+                <textarea id="message" placeholder="Enter Your Message" name="Yourmessage"></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 House Renting Application produce by precious</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
